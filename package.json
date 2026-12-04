@@ -31,7 +31,7 @@
     },
     "license": "Apache-2.0",
     "devDependencies": {
-        "electron": "^30.0.6",
+        "electron": "^42.11.16",
         "electron-installer-dmg": "^4.0.0",
         "electron-installer-windows": "^3.0.0",
         "electron-packager": "npm:@electron/packager@<18.1"
@@ -42,7 +42,7 @@
     },
     "dependencies": {
         "@vscode/sudo-prompt": "^9.3.1",
-        "axios": "^1.7.4",
+        "axios": "^1.20.0",
         "crypto-js": "^4.2.0",
         "doh-js-client": "^0.2.1",
         "fs-plus": "^3.1.1",
