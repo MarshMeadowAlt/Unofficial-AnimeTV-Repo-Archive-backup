@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/Unofficial-AnimeTV-Repo-Archive](https://github.com/MarshMeadow/Unofficial-AnimeTV-Repo-Archive)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # 🎬 AnimeTV
 
 AnimeTV is a cross-platform anime streaming application. It supports AndroidTV, GoogleTV, FireTV, Android Smartphone, Windows (x64 & arm64), Linux (portable, deb, rpm) and MacOS (no binary).
